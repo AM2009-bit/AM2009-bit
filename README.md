@@ -2,6 +2,8 @@
 
 I'm a high school student exploring mechanical and aerospace engineering through code.
 
+**[See my portfolio](https://am2009-bit.github.io)** · [Avion](https://aerospace-learn.win) · [Instagram](https://www.instagram.com/aerospace_learn/) · [YouTube](https://www.youtube.com/@AdM-t3l)
+
 ## Featured project: [Avion](https://aerospace-learn.win)
 
 A free rocket lab for students aged 11 to 18. They learn the science, build a rocket in 3D, fly it in a physics simulation, and find out why it worked or what to change.
